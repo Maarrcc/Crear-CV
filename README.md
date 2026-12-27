@@ -4,7 +4,7 @@ Generador de CV en formato Harvard. Se edita directamente sobre la hoja y se des
 
 ## Uso
 
-1. Abre `cv.html` en el navegador.
+1. Abre `index.html` en el navegador.
 2. Pulsa **Importar** para cargar tus datos (`.json`), o escribe sobre la plantilla vacía.
 3. Haz clic en cualquier texto para editarlo.
 4. Pulsa **Descargar PDF** y elige "Guardar como PDF". Desmarca "Encabezados y pies de página".
